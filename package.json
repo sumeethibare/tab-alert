@@ -1,6 +1,6 @@
 {
   "name": "tab-alert",
-  "version": "1.0.0-beta.0",
+  "version": "1.0.0-beta.1",
   "description": "Make your web app's browser tab communicate important updates.",
   "type": "module",
   "sideEffects": false,
