@@ -1,0 +1,34 @@
+name: Feature Request
+description: Suggest an improvement or new capability for tab-alert.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea for `tab-alert`!
+        Keep in mind our core principles: zero runtime dependencies, full SSR safety, respecting `prefers-reduced-motion`, and never requesting `Notification` permission.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem or use case does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the API or behavior you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any workarounds or alternative designs you considered.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Links, examples, or browser constraints relevant to this request.
